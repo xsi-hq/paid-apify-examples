@@ -20,6 +20,7 @@ Example input (`input.json`):
 
 Set `APIFY_TOKEN` to your own Apify token before running. Running an example starts a paid Actor run on your Apify account.
 
+- Ready-to-run Apify example, input already set, pay on Apify: https://apify.com/xsi/c2pa-ai-disclosure-validator/examples/c2pa-ai-disclosure-validator-example
 - Actor: https://apify.com/xsi/c2pa-ai-disclosure-validator
 - GitHub Action: https://github.com/xsi-hq/c2pa-ai-disclosure-validator-action
 - Public catalog: https://xsi-hq.github.io/paid-apify-catalog/

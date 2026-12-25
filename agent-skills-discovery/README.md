@@ -20,6 +20,7 @@ Example input (`input.json`):
 
 Set `APIFY_TOKEN` to your own Apify token before running. Running an example starts a paid Actor run on your Apify account.
 
+- Ready-to-run Apify example, input already set, pay on Apify: https://apify.com/xsi/agent-skills-discovery/examples/agent-skills-discovery-mcp
 - Actor: https://apify.com/xsi/agent-skills-discovery
 - GitHub Action: https://github.com/xsi-hq/agent-skills-discovery-action
 - Public catalog: https://xsi-hq.github.io/paid-apify-catalog/
