@@ -21,6 +21,7 @@ Example input (`input.json`):
 
 Set `APIFY_TOKEN` to your own Apify token before running. Running an example starts a paid Actor run on your Apify account.
 
+- Ready-to-run Apify example, input already set, pay on Apify: https://apify.com/xsi/pdf-to-markdown/examples/pdf-to-markdown-arxiv
 - Actor: https://apify.com/xsi/pdf-to-markdown
 - GitHub Action: https://github.com/xsi-hq/pdf-to-markdown-action
 - Public catalog: https://xsi-hq.github.io/paid-apify-catalog/

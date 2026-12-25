@@ -21,6 +21,7 @@ Example input (`input.json`):
 
 Set `APIFY_TOKEN` to your own Apify token before running. Running an example starts a paid Actor run on your Apify account.
 
+- Ready-to-run Apify example, input already set, pay on Apify: https://apify.com/xsi/sitemap-url-extractor/examples/sitemap-url-extractor-apify-docs
 - Actor: https://apify.com/xsi/sitemap-url-extractor
 - GitHub Action: https://github.com/xsi-hq/sitemap-url-extractor-action
 - Public catalog: https://xsi-hq.github.io/paid-apify-catalog/
