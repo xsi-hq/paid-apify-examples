@@ -22,6 +22,7 @@ Example input (`input.json`):
 
 Set `APIFY_TOKEN` to your own Apify token before running. Running an example starts a paid Actor run on your Apify account.
 
+- Ready-to-run Apify example, input already set, pay on Apify: https://apify.com/xsi/tech-stack-detector/examples/tech-stack-detector-wordpress
 - Actor: https://apify.com/xsi/tech-stack-detector
 - GitHub Action: https://github.com/xsi-hq/tech-stack-detector-action
 - Public catalog: https://xsi-hq.github.io/paid-apify-catalog/

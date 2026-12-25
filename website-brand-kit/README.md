@@ -20,6 +20,7 @@ Example input (`input.json`):
 
 Set `APIFY_TOKEN` to your own Apify token before running. Running an example starts a paid Actor run on your Apify account.
 
+- Ready-to-run Apify example, input already set, pay on Apify: https://apify.com/xsi/website-brand-kit/examples/website-brand-kit-stripe
 - Actor: https://apify.com/xsi/website-brand-kit
 - GitHub Action: https://github.com/xsi-hq/website-brand-kit-action
 - Public catalog: https://xsi-hq.github.io/paid-apify-catalog/
