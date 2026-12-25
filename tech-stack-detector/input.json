@@ -1,0 +1,7 @@
+{
+  "urls": [
+    "wordpress.org"
+  ],
+  "checkDns": true,
+  "minConfidence": 50
+}

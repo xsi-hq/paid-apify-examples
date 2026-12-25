@@ -1,0 +1,9 @@
+{
+  "companies": [
+    "greenhouse:anthropic"
+  ],
+  "keywords": [
+    "engineer"
+  ],
+  "maxJobsPerCompany": 10
+}

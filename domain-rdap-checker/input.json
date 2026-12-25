@@ -1,0 +1,6 @@
+{
+  "domains": [
+    "example.com"
+  ],
+  "checkDns": true
+}

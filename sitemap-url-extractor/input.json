@@ -1,0 +1,6 @@
+{
+  "urls": [
+    "docs.apify.com"
+  ],
+  "maxUrlsPerSite": 5000
+}

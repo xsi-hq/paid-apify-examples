@@ -1,0 +1,6 @@
+{
+  "urls": [
+    "https://api.xsi-ai.com/v1/domain-rdap"
+  ],
+  "method": "GET"
+}

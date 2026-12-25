@@ -1,0 +1,21 @@
+{
+  "tools": [
+    {
+      "name": "search_docs",
+      "description": "Search public documentation by query.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search query"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

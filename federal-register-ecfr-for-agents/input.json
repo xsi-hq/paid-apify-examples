@@ -1,0 +1,11 @@
+{
+  "action": "search_federal_register",
+  "query": "truth in lending",
+  "documentTypes": [
+    "RULE"
+  ],
+  "publicationDateGte": "2026-01-01",
+  "maxRecords": 1,
+  "includeMarkdown": true,
+  "includeFullText": false
+}
